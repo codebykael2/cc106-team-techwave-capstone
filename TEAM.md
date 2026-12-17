@@ -8,3 +8,8 @@
 - **Student ID:** 2411600009
 - **Scrum Role:** Developer
 - **Preferred Stack:** Backend
+
+## Robert Solomon Sorillo
+- **Student ID:** 2411600008
+- **Scrum Role:** Product Owner
+- **Preferred Stack:** Mobile
