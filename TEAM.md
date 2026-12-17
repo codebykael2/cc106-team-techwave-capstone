@@ -13,3 +13,8 @@
 - **Student ID:** 2411600008
 - **Scrum Role:** Product Owner
 - **Preferred Stack:** Mobile
+
+## Yancy Jasmier V. Nawa
+- **Student ID:** 2411600111
+- **Scrum Role:** Developer
+- **Preferred Stack:** DevOps
